@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ranking do karaokê</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="ranking">
+    <header class="topo">
+      <h1>Ranking do karaokê</h1>
+      <nav><a href="/painel">Voltar ao painel</a></nav>
+    </header>
+
+    <div class="periodo" role="group" aria-label="Período">
+      <button type="button" data-p="mes" aria-pressed="true">Últimos 30 dias</button>
+      <button type="button" data-p="geral" aria-pressed="false">Desde sempre</button>
+    </div>
+
+    <div class="duas">
+      <section class="bloco">
+        <h2>Quem mais cantou</h2>
+        <ol id="cantores"></ol>
+      </section>
+      <section class="bloco">
+        <h2>Quem mais veio</h2>
+        <ol id="visitas"></ol>
+      </section>
+    </div>
+  </main>
+  <script src="/comum.js"></script>
+  <script src="/ranking.js"></script>
+</body>
+</html>

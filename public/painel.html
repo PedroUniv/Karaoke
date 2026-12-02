@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel do karaokê</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Painel do karaokê</h1>
+    <nav>
+      <a href="/tv" target="_blank" rel="noopener">Abrir tela da TV</a>
+      <a href="/ranking" target="_blank" rel="noopener">Ver ranking</a>
+    </nav>
+  </header>
+
+  <main class="colunas">
+    <section class="bloco">
+      <h2>Quem vai cantar?</h2>
+      <label for="nome">Nome da pessoa</label>
+      <input id="nome" list="sugestoes" autocomplete="off" placeholder="Ex.: Mariana">
+      <datalist id="sugestoes"></datalist>
+
+      <form id="form-busca">
+        <label for="busca">Música</label>
+        <div class="linha">
+          <input id="busca" autocomplete="off" placeholder="Nome da música ou artista">
+          <button type="submit">Buscar karaokê</button>
+        </div>
+      </form>
+      <p id="aviso" role="status"></p>
+      <ul id="resultados" class="resultados"></ul>
+    </section>
+
+    <section class="bloco">
+      <h2>Fila</h2>
+      <div id="agora"></div>
+      <ol id="fila" class="fila"></ol>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/comum.js"></script>
+  <script src="/painel.js"></script>
+</body>
+</html>

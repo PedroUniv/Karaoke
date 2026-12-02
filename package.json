@@ -1,0 +1,14 @@
+{
+  "name": "karaoke",
+  "version": "1.0.0",
+  "description": "Fila de karaokê com busca no YouTube, tela de TV e rankings",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.11.0",
+    "socket.io": "^4.7.5"
+  }
+}

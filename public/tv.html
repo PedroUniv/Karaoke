@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaokê</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="tv">
+  <div id="inicio" class="inicio">
+    <button id="btn-inicio" type="button">Iniciar a tela do karaokê</button>
+    <p>Clique uma vez para liberar o som dos vídeos.</p>
+  </div>
+
+  <main class="palco">
+    <section class="video">
+      <div id="player"></div>
+      <div class="espera">
+        <h1>Karaokê</h1>
+        <p>A fila está vazia. Fale com o organizador para colocar seu nome.</p>
+      </div>
+    </section>
+    <aside class="lateral">
+      <div class="agora">
+        <span class="rotulo">Cantando agora</span>
+        <strong id="quem">Ninguém ainda</strong>
+        <span id="musica"></span>
+      </div>
+      <h2>Próximos</h2>
+      <ol id="proximos"></ol>
+
+      <section class="rank" aria-label="Ranking">
+        <h2>Ranking</h2>
+        <small id="rk-periodo"></small>
+        <div class="duas-col">
+          <div>
+            <h3>Mais cantaram</h3>
+            <ol id="rk-cantores" class="rk"></ol>
+          </div>
+          <div>
+            <h3>Mais vieram</h3>
+            <ol id="rk-visitas" class="rk"></ol>
+          </div>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/comum.js"></script>
+  <script src="/tv.js"></script>
+</body>
+</html>
